@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.semana_10_coompose"
+    namespace = "com.example.coompose"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.semana_10_coompose"
+        applicationId = "com.example.coompose"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
